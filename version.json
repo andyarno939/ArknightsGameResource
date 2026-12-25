@@ -2,7 +2,7 @@
   "server": "official",
   "clientVersion": "2.8.01",
   "resVersion": "26-12-23-16-37-55-81331393",
-  "generatedAtUtc": "2026-12-25T05:59:27Z",
+  "generatedAtUtc": "2026-12-25T07:43:52Z",
   "excelTablesCount": 57,
   "excelTables": [
     "activity_table",
@@ -68,6 +68,8 @@
     "avatar": 2269,
     "portrait": 1435,
     "item": 1478,
+    "item_raw": 1478,
+    "item_bg": 6,
     "enemy": 1874,
     "building_skill": 565,
     "skills": 1766

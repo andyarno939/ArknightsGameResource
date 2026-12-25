@@ -9,7 +9,9 @@
 - `gamedata/story`、`gamedata/[uc]lua`：剧情对话文本与配置脚本
 - `avatar`：干员、召唤物与装置头像（`180x180` RGBA PNG）
 - `portrait`：干员半身像（`180x360` RGBA PNG）
-- `item`：游戏物品与材料图标（`183x183` RGBA PNG）
+- `item`：游戏物品与材料图标（`183x183` RGBA PNG，含稀有度底框）
+- `item_raw`：未叠加底框的纯透明底独立物品与材料前景图标（`180x180` RGBA PNG）
+- `item_bg`：物品 1~6 星通用稀有度品质底框（`sprite_item_r1.png` ~ `sprite_item_r6.png`，`183x183` RGBA PNG）
 - `enemy`：敌人头像图标（`158x158` RGBA PNG）
 - `building_skill`：基建技能图标（`36x36` RGBA PNG）
 - `skills`：干员战斗技能图标（`128x128` RGBA PNG）
